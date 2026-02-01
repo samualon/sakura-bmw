@@ -1,0 +1,57 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[ 󰣇 ](bg:#41253C fg:#F3E8EE)\
+[](bg:#B65469 fg:#41253C)\
+$directory\
+[](fg:#B65469 bg:#477393)\
+$git_branch\
+$git_status\
+[](fg:#477393 bg:#B65469)\
+$nodejs\
+$rust\
+[](fg:#B65469 bg:#5B3354)\
+$time\
+[ ](fg:#5B3354)\
+\n $character"""
+
+[character]
+success_symbol = '[󰁕](bold fg:#FFF)'
+error_symbol = '[󰁕](bold fg:#BF6A7D)'
+
+[directory]
+style = "fg:#F3E8EE bg:#B65469"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:#487393 fg:#F3E8EE"
+format = '[[ $symbol $branch ](fg:#F3E8EE bg:#487393)]($style)'
+
+[git_status]
+style = "bg:#487393 fg:#F3E8EE"
+format = '[[($all_status$ahead_behind )](fg:#F3E8EE bg:#487393)]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:#B65469"
+format = '[[ $symbol ($version) ](fg:#F3E8EE bg:#B65469)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#B65469"
+format = '[[ $symbol ($version) ](fg:#F3E8EE bg:#B65469)]($style)'
+
+[time]
+disabled = false
+time_format = "%R" # Hour:Minute Format
+style = "bg:#5B3354"
+format = '[[  $time ](fg:#F3E8EE bg:#5B3354)]($style)'

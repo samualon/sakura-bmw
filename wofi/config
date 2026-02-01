@@ -1,0 +1,9 @@
+show=drun
+term=kitty
+prompt=Search anything...
+insensitive=true
+
+width=600
+height=250
+hide_scroll=true
+key_expand=Shift_L

@@ -1,0 +1,73 @@
+{
+	// General
+	"layer": "top",
+	"height": 38,
+
+	// Modules init
+	"modules-left": ["image#arch", "mpris", "idle_inhibitor"],
+	"modules-center": ["hyprland/workspaces"],
+	"modules-right": ["temperature", "wireplumber", "network", "hyprland/language", "tray", "clock"],
+
+	// Modules config
+	"image#arch": {
+		"path": "/home/samuel/.config/image-assets/arch-linux.png",
+		"on-click": "wlogout",
+	},
+	"idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+        "activated": " ",
+        "deactivated": " "
+		}
+	},
+	"mpris": {
+		"format": "{player_icon} {artist} • {title}",
+		"format-paused": "{status_icon} {artist} • {title}",
+		"artist-len": 15,
+		"title-len": 25,
+		"player-icons": {
+			"default": " ",
+			"spotify": " "
+		},
+		"status-icons": {
+			"paused": " "
+		},
+	},
+	"wireplumber": {
+		"format": "{volume}% ♫",
+		"format-muted": "✖ ♫",
+		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+		"on-click-right": "hyprctl dispatch exec '[float; size 700 500]' pavucontrol"
+	},
+	"hyprland/window": {
+		"max-length": 32
+	},
+	"temperature": {
+		"format": "{temperatureC}°",
+		"critical-threshold": 65,
+		"tooltip": false
+	},
+	"network": {
+		"interface": "enp8s0",
+		"format": "{bandwidthDownBits} 🌐",
+		"format-ethernet": "✔ 🌐",
+		"format-disconnected": "✖ 🌐", //An empty format will hide the module.
+		"tooltip-format": "{ifname} via {gwaddr}",
+		"tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+		"tooltip-format-disconnected": "Disconnected",
+		"max-length": 50
+	},
+	"clock": {
+		"format-alt": "{:%a, %d. %b  %H:%M}",
+		"tooltip": false,
+	},
+	"hyprland/language": {
+		"format": "{} ⌨",
+		"format-be": "BE",
+		"format-en": "EN",
+	},
+	"tray": {
+		"icon-size": 21,
+		"spacing": 10
+	}
+}

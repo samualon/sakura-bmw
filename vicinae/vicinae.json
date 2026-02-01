@@ -1,0 +1,25 @@
+{
+    "closeOnFocusLoss": true,
+    "considerPreedit": false,
+    "faviconService": "twenty",
+    "font": {
+        "normal": "Bricolage Grotesque",
+        "size": 11
+    },
+    "keybinding": "default",
+    "keybinds": {
+    },
+    "popToRootOnClose": true,
+    "rootSearch": {
+        "searchFiles": false
+    },
+    "theme": {
+        "iconTheme": "Qogir-Dark",
+        "name": "sakura-bmw"
+    },
+    "window": {
+        "csd": true,
+        "opacity": 0.75,
+        "rounding": 10
+    }
+}
